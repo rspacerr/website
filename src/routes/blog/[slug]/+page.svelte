@@ -5,7 +5,7 @@
 </script>
 
 <article>
-	<h1>{title}</h1>
+	<h1 class="blog-title">{title}</h1>
 	<h5 class="date">Published: {date}</h5>
 	<Content />
 </article>

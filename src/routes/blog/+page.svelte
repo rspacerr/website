@@ -17,7 +17,7 @@
         {post.meta.description}
       </div>
     {/if}
-    <h5 class="date">
+    <h5 class="date-mini">
       Published {post.meta.date}
     </h5>
   </li>
