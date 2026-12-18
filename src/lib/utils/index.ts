@@ -9,7 +9,7 @@ export const fetchPosts = async () => {
   const allPosts = await Promise.all(
     iterablePosts.map(async ([path, resolver]) => {
       const { metadata } = await resolver(); 
-      // slice off route and file extension
+      // slice off route and file extension; assume file extension is *.md
       const postPath = path.slice(11, 16) + path.substring(22, path.length-3);
 
       return {

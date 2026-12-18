@@ -1,28 +1,34 @@
 ---
-title: Hello World
+title: Mic Check 
 date: '2026-06-17'
 description: This is a test description! 
 ---
 
-Is this thing on? I suppose this is my *real* first blog post.
+# Big Hi
+ 
+## Kinda big Hi
 
-I'm going to test all the different features.
-
-# Like, is this super big?
-
-## Is this like, also pretty big, but not as big?
+### Hello
 
 ```py
-# Will this render properly?
-print("I'm sure I'll be writing a lot of code.")
-print("I'll even add in another line just to be sure.")
+messages = [
+  "Hi everybody.",
+  "This is a markdown formatter for code blocks.",
+  "Fun Fact: This was the last thing I had been looking at before starting my 2026 Summer Vacation.",
+]
+print_fun(messages)
+
+def print_fun(messages: list[str]) -> None:
+  for msg in messages:
+    print(msg)
 ```
 
-To quote,
-> I really hope this works.
+> This must be profound
+> If I spent time quoting it
+> Only to forget
 
-Maybe we'll have some lists too, including:
 1. one
 2. two
 3. three
-Ok, we can probably end it there.
+
+Wow a convenient link to a primary reference [how convenient](https://joshcollinsworth.com/blog/build-static-sveltekit-markdown-blog)
