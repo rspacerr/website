@@ -2,11 +2,12 @@
 .blog-title {
   margin-bottom: 0;
   color: var(--highlight-default);
+  border-bottom: 1px solid #3d444db3;
 }
 
 .date {
   width: 100%;
-  margin: 0 auto;
+  margin: 0.5em 0 auto;
   padding-bottom: 1.5rem;
 }
 

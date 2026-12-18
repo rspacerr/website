@@ -23,9 +23,9 @@ def print_fun(messages: list[str]) -> None:
     print(msg)
 ```
 
-> This must be profound
-> If I spent time quoting it
-> Only to forget
+> This must be profound  
+> If I spent time quoting it  
+> 
 
 1. one
 2. two
